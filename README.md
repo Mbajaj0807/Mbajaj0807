@@ -43,7 +43,7 @@ I enjoy working close to production systems — deploying services, automating w
 ---
 
 ### 📫 Let’s Connect
-- LinkedIn: https://www.linkedin.com/in/manan-bajaj
+- LinkedIn: https://www.linkedin.com/in/manan-bajaj-
 - Email: Mananbajaj0807@gmail.com
 
 ---
