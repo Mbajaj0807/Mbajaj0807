@@ -1,6 +1,6 @@
 ## Hi, I'm Manan 👋
 
-DevOps Intern focused on cloud infrastructure, backend automation, and system reliability.  
+CSE Student focused on cloud infrastructure, backend automation, and system reliability.  
 I enjoy working close to production systems — deploying services, automating workflows, and understanding how things behave at scale.
 
 ---
