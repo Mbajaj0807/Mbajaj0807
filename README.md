@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=7F77DD&height=200&section=header&text=Manan%20Bajaj&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20%7C%20Mobile%20Developer&descAlignY=55&descAlign=50" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=7F77DD&height=200&section=header&text=Manan%20Bajaj&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=I%20find%20broken%20things%20and%20fix%20them%20with%20code&descAlignY=55&descAlign=50" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=7F77DD&center=true&vCenter=true&width=600&lines=Flutter+%2F+Dart+Developer;Full-Stack+Engineer;Node.js+%2B+React+Builder;Problem+Solver+%F0%9F%9A%80;Open+to+Opportunities)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=7F77DD&center=true&vCenter=true&width=700&lines=I+spot+inefficiencies+and+automate+them;Full-Stack+%2B+Mobile+Engineer;Backend+systems+that+actually+work;Shipped+to+real+users+%F0%9F%9A%80;Open+to+Opportunities)](https://git.io/typing-svg)
 
 <br/>
 
@@ -25,8 +25,13 @@ const manan = {
   honors:     "Dean's List Award",
   location:   "Noida, India",
   role:       "SDE Intern @ SocioShop (May–Jul 2025)",
-  focus:      ["Full-Stack", "Mobile", "REST APIs", "Clean Architecture"],
-  openTo:     "SDE / Mobile / Full-Stack roles",
+
+  // what actually drives me
+  pattern:    "see inefficiency → understand why → build the fix → ship it",
+  shipped:    ["ERP automation bot (100+ users)", "agri-tech dashboard", "fitness app"],
+  currently:  ["full-stack", "automation", "AI-assisted workflows"],
+
+  openTo:     "roles where I can own problems end-to-end",
 };
 ```
 
@@ -41,10 +46,10 @@ const manan = {
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 **Mobile**
 
@@ -64,6 +69,11 @@ const manan = {
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**AI & ML**
+
+![HuggingFace](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 
 **Tools & Infra**
 
@@ -91,15 +101,17 @@ const manan = {
 
 ---
 
-## 🚀 Pinned Projects
+## 🚀 Shipped Projects
+
+> Not side projects. Things that run, that solve real friction.
 
 <div align="center">
 
-| Project | Description | Stack |
-|---|---|---|
-| [**BodySync**](https://github.com/Mbajaj0807/bodysync) | Production-ready cross-platform fitness app — workout logging, body metrics, Firebase auth | Flutter · Dart · Firebase |
-| [**Fasal.AI**](https://github.com/Mbajaj0807/Fasal.ai) | Smart agri-tech dashboard — satellite NDVI + weather APIs → automated crop stress SMS alerts | Node.js · React · GEE |
-| [**Commit-Daily**](https://github.com/Mbajaj0807/commit-daily) | Full-stack habit & finance tracker with streak gamification and progress visualization | React · Node.js · MongoDB |
+| Project | The Problem It Solves | Stack | Users |
+|---|---|---|---|
+| [**Fasal.AI**](https://github.com/Mbajaj0807/Fasal.ai) | Farmers can't monitor crop stress in real-time — pulled satellite NDVI data + weather APIs → SMS alerts | Node.js · React · Google Earth Engine | — |
+| [**BodySync**](https://github.com/Mbajaj0807/bodysync) | Cross-platform fitness tracking with clean architecture, real-time sync, adaptive iOS/Android UI | Flutter · Dart · Firebase | — |
+| [**LogOps AI**](https://github.com/Mbajaj0807/logops-AI) | Distributed logs are unreadable at scale — 8-stage ML pipeline to detect anomalies across 11M+ HDFS logs | BERT · PyTorch · FAISS | — |
 
 </div>
 
@@ -109,25 +121,32 @@ const manan = {
 
 ```
 ▸ SDE Intern — SocioShop                          May 2025 – Jul 2025
-  Node.js · Express.js · MongoDB · REST APIs · DTDC Webhooks · SMTP
+  Owned backend modules (order management, shipping, refunds) end-to-end
+  Integrated DTDC webhooks, shipped from spec to production independently
+  Node.js · Express.js · MongoDB · REST APIs · Webhooks
 
 ▸ Tech Team Member — IEEE Student Branch           Aug 2023 – May 2024
-  Bennett University · Triverse (Large-scale inter-college tech fest)
+  Bennett University · Triverse (large-scale inter-college tech fest)
 ```
 
 ---
 
-## 🎓 Education & Certifications
+## 🧠 How I think
+
+```
+1. What's the actual problem?        // not the surface complaint
+2. Why does it exist?                // find the real constraint
+3. What's the smallest thing I can ship to test the fix?
+4. Does it work for real users?      // ship → measure → iterate
+```
+
+---
+
+## 🎓 Education
 
 **Bennett University** — B.Tech in Computer Science `Aug 2023 – Present`
 > CGPA: **9.0 / 10.0** · 🏆 Dean's List Award
 
-**Certifications**
-
-- ✅ Introduction to Artificial Intelligence — *IBM*
-- ✅ Operating Systems and You — *Google*
-- ✅ Fundamentals of Network Communication — *University of Colorado*
-- ✅ Peer-to-Peer Protocols & LANs — *University of Colorado*
 
 ---
 
