@@ -1,58 +1,54 @@
-<div align="center">
+# Hi, I'm Manan Bajaj 👋
 
-# Hey, I'm Manan Bajaj 👋
+💻 Software Developer | B.Tech CSE
 
-### CS student building full-stack products and practical AI systems.
+I enjoy building applications, working with backend systems, and exploring new technologies.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/manan-bajaj-)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mananbajaj0807@gmail.com)
-[![Location](https://img.shields.io/badge/Noida%2C%20India-171717?style=flat-square&logo=googlemaps&logoColor=white)](https://www.google.com/maps?q=Noida,+India)
+## 🛠️ Tech Stack
 
-</div>
+### Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,java,python,js,dart" />
+</p>
 
-<br />
+### Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,flutter" />
+</p>
 
-I like finding real problems, understanding why they exist, and shipping solutions that actually work.
+### Database & Cloud
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,firebase,mysql,aws,vercel" />
+</p>
 
-I'm currently studying Computer Science at **Bennett University** and enjoy working across product, backend, and AI/ML systems.
+### Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman" />
+</p>
 
-## What I'm building
+## 💼 Experience
 
-| Project | What it does |
-| --- | --- |
-| **Adulting** | Making everyday adult responsibilities simpler and easier to manage. |
-| **aamantran.site** | Personalized invitation websites for weddings, birthdays, housewarmings, and more. |
-| **LogOps AI** | AI-powered log analysis for anomaly detection in distributed systems, built and tested on **11M+ HDFS logs**. |
+**Rakuten India** — Associate / Intern  
+- Working with Cross Platform Services (CPS) in Global AdTech.
+- QA and validation of advertising workflows using SQL, Linux and Java jobs.
 
-## Toolbox
+**SocioShop** — Software Development Intern
+- Developed backend modules using Node.js, Express.js and MongoDB.
+- Worked on API development and backend functionality.
 
-**Languages** &nbsp; TypeScript · JavaScript · Python · Dart · C++  
-**Frontend** &nbsp; React · Tailwind CSS · Flutter  
-**Backend** &nbsp; Node.js · Express · MongoDB · Firebase  
-**AI / ML** &nbsp; PyTorch · Hugging Face · FAISS  
-**Tools** &nbsp; Git · Docker · AWS
+## 🚀 Projects
+- **BodySync** — Fitness tracking application.
+- **OneTimeLink** — Secure one-time link utility.
+- **Meal Exchange System** — Campus meal exchange platform.
+- **WhatsApp Login Utility** — WhatsApp-based authentication utility.
 
-## Experience
+## 📊 GitHub Stats
 
-**SDE Intern · SocioShop**  
-*May 2025 – Jul 2025*
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true" height="150" />
+</p>
 
-Worked on backend systems for orders, shipping, refunds, APIs, and webhook integrations.
+## 📫 Connect with me
 
-## Education
-
-**Bennett University** — B.Tech, Computer Science  
-**CGPA:** 9.0 / 10 · Dean's List
-
-## A little more
-
-```text
-see problem → understand it → build the fix → ship it
-```
-
-<div align="center">
-
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=mbajaj0807&show_icons=true&hide_title=true&hide_border=true&include_all_commits=true&count_private=true&theme=transparent" alt="Manan's GitHub stats" />
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mbajaj0807&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
-
-</div>
+[LinkedIn](YOUR_LINKEDIN_URL) · [GitHub](https://github.com/YOUR_USERNAME)
